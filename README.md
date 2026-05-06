@@ -1,10 +1,10 @@
-# ⚡ PCIe Driver & Bare-Metal Firmware for Embedded Linux
+#  PCIe Driver & Bare-Metal Firmware for Embedded Linux
 
 > High-efficiency PCIe driver and bare-metal firmware for real-time embedded Linux platforms on ARM Cortex-A SoCs — achieving 25% throughput improvement with ultra-low-latency data transmission.
 
 ---
 
-## 📌 Project Overview
+##  Project Overview
 
 This project implements a **production-grade PCIe driver** in C/C++ for Embedded Linux, enabling low-latency data transmission from a custom accelerator card. Paired with **bare-metal firmware** for Ethernet and SPI-based data acquisition systems.
 
@@ -12,7 +12,7 @@ Built and validated at **Rivian** for automotive-grade embedded Linux platforms.
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 | Category | Technologies |
 |---|---|
@@ -27,7 +27,7 @@ Built and validated at **Rivian** for automotive-grade embedded Linux platforms.
 
 ---
 
-## 🏗️ Architecture
+##  Architecture
 
 ```
 User Space
@@ -54,7 +54,7 @@ Kernel Space
 
 ---
 
-## ✨ Key Features
+##  Key Features
 
 - ✅ **PCIe kernel driver** with DMA support for high-throughput data transfers
 - ✅ **25% throughput improvement** over baseline via optimized descriptor rings
@@ -96,7 +96,7 @@ pcie-driver/
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Prerequisites
 - Linux kernel headers (≥ 5.10)
@@ -134,7 +134,7 @@ python test_regression.py --verbose
 
 ---
 
-## 🐛 Debugging
+##  Debugging
 
 ### KGDB (live kernel debugging)
 
